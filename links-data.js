@@ -27,16 +27,5 @@ window.LINKTREE_DATA = {
       "icon": "facebook"
     }
   ],
-  "links": [
-    {
-      "id": "link-1797498380624",
-      "title": "helo",
-      "subtitle": "",
-      "url": "https://vibingwiththestars.in/",
-      "category": "General",
-      "badge": "",
-      "featured": false,
-      "active": true
-    }
-  ]
+  "links": []
 };
