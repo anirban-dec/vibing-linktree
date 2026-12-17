@@ -27,5 +27,16 @@ window.LINKTREE_DATA = {
       "icon": "facebook"
     }
   ],
-  "links": []
+  "links": [
+    {
+      "id": "link-1797498726954",
+      "title": "Your Complete Rashifal 2027",
+      "subtitle": "Visit the website and select your Moon Sign to explore your 2027 predictions",
+      "url": "https://rashi2027summary.vercel.app/",
+      "category": "Tools",
+      "badge": "FREE",
+      "featured": true,
+      "active": true
+    }
+  ]
 };
