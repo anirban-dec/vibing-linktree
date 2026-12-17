@@ -37,6 +37,46 @@ window.LINKTREE_DATA = {
       "badge": "FREE",
       "featured": true,
       "active": true
+    },
+    {
+      "id": "link-1797499161701",
+      "title": "Mahadasha Guide",
+      "subtitle": "Visit the website and enter your birth details to explore your Mahadasha Guide",
+      "url": "https://mahadasha-guide.netlify.app/",
+      "category": "General",
+      "badge": "FREE",
+      "featured": false,
+      "active": true
+    },
+    {
+      "id": "link-1797498991111",
+      "title": "Your Personal Lo Shu Grid Report",
+      "subtitle": "Visit the website and enter your date of birth to generate your personalized Lo Shu Grid report.",
+      "url": "https://loshugrid-report.vercel.app/",
+      "category": "Tools",
+      "badge": "FREE",
+      "featured": true,
+      "active": true
+    },
+    {
+      "id": "link-1797499258071",
+      "title": "Your Nakshatra Tree Guide",
+      "subtitle": "Visit the website and select your Nakshatra to discover your associated sacred tree",
+      "url": "https://vibing-with-the-stars-27-nakshatra.netlify.app/",
+      "category": "General",
+      "badge": "FREE",
+      "featured": false,
+      "active": true
+    },
+    {
+      "id": "link-1797498892017",
+      "title": "Discover Your Ishtadev",
+      "subtitle": "Visit the website and enter your birth details to find your Ishtadev.",
+      "url": "https://ishtadev-finder.vercel.app/",
+      "category": "Tools",
+      "badge": "HOT",
+      "featured": false,
+      "active": true
     }
   ]
 };
