@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vibing with the Stars | Astrology Links</title>
+    <meta
+      name="description"
+      content="Astrology readings, cosmic insights, and official links from Vibing with the Stars."
+    />
+    <link rel="icon" type="image/png" href="logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="cosmos-bg" aria-hidden="true"></div>
+    <div class="nebula nebula-1" aria-hidden="true"></div>
+    <div class="nebula nebula-2" aria-hidden="true"></div>
+
+    <main class="container">
+      <!-- 1. Compact Logo (Small) & Name -->
+      <header class="header-compact">
+        <div class="logo-ring">
+          <img
+            id="profile-logo"
+            src="logo.png"
+            alt="Vibing with the Stars Logo"
+            class="logo-img"
+          />
+        </div>
+        <div class="header-text">
+          <h1 id="profile-name" class="brand-name">Vibing with the Stars</h1>
+          <p id="profile-tagline" class="brand-tagline">
+            Astrology • Cosmic Insights • Guidance ✨
+          </p>
+        </div>
+      </header>
+
+      <!-- 2. Linktree Section (Top & Immediately Visible) -->
+      <section class="linktree-section" aria-label="Linktree Links">
+        <div class="section-head">
+          <span class="section-label">✦ Quick Links</span>
+        </div>
+        <div id="links-container" class="links-list"></div>
+      </section>
+
+      <!-- 3. Official Website Link -->
+      <section
+        id="website-section"
+        class="website-section"
+        aria-label="Official Website"
+      ></section>
+
+      <!-- Footer & Socials -->
+      <footer class="footer">
+        <div
+          id="social-links"
+          class="social-row"
+          aria-label="Social Media"
+        ></div>
+        <p class="copyright">© <span id="year"></span> Vibing with the Stars</p>
+      </footer>
+    </main>
+
+    <script src="links-data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
